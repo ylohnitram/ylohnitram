@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Martin Holy: crypto and trading systems, AI agent harnesses" width="100%">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ylohnitram-1e2329?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ylohnitram)
-[![Website](https://img.shields.io/badge/Web-martin--holy.online-1e2329?style=flat-square&logo=googlechrome&logoColor=white)](https://martin-holy.online)
+[![Website](https://img.shields.io/badge/Web-martin--holy.online-1e2329?style=flat-square&logo=googlechrome&logoColor=white)](https://ylohnitram.dev)
 [![Email](https://img.shields.io/badge/Mail-ylohnitram%40gmail.com-1e2329?style=flat-square&logo=gmail&logoColor=white)](mailto:ylohnitram@gmail.com)
 [![MIE](https://img.shields.io/badge/MIE-BTC_research-F7931A?style=flat-square&logo=bitcoin&logoColor=white)](https://github.com/Replikanti/mie)
 [![Agentis](https://img.shields.io/badge/Agentis-agent_runtime-0ecb81?style=flat-square)](https://github.com/Replikanti/agentis)
