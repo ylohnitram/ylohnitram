@@ -5,6 +5,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ylohnitram-1e2329?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ylohnitram)
 [![Website](https://img.shields.io/badge/Web-ylohnitram.dev-1e2329?style=flat-square&logo=googlechrome&logoColor=white)](https://ylohnitram.dev)
 [![Email](https://img.shields.io/badge/Mail-ylohnitram%40gmail.com-1e2329?style=flat-square&logo=gmail&logoColor=white)](mailto:ylohnitram@gmail.com)
+[![Boneli](https://img.shields.io/badge/Boneli-agent_debugging-f6465d?style=flat-square)](https://github.com/Replikanti/boneli)
 [![MIE](https://img.shields.io/badge/MIE-BTC_research-F7931A?style=flat-square&logo=bitcoin&logoColor=white)](https://github.com/Replikanti/mie)
 [![Agentis](https://img.shields.io/badge/Agentis-agent_runtime-0ecb81?style=flat-square)](https://github.com/Replikanti/agentis)
 
@@ -22,6 +23,7 @@ Measure first. An edge counts only if it survives replay, out-of-sample validati
 
 | Project | Area | What it is |
 |---|---|---|
+| [**Boneli**](https://github.com/Replikanti/boneli) | `agent debugging` | Agent-driven debugging, in Rust. Builds a replica of the application with data for every bug, reproduces the bug in it, finds the root cause with verified citations and opens the fix as a pull request. Agents run in its own sandbox runtime with no network and no secrets, and a fix passes only when the reproduction test goes from red to green in a clean environment. The runner is open source under Apache 2.0. In development. |
 | [**MIE**](https://github.com/Replikanti/mie) | `btc perps` | Market Intelligence Engine for the BTCUSDT perpetual, in Rust. Maps market state, regime and order flow, measures how the market behaves in each context, and only then discovers and validates strategies. Agents run the research loop, never the numbers. |
 | [**dark-factory**](https://github.com/Replikanti/agentis-colonies/tree/main/dark-factory) | `web3 security` | Autonomous security research federation: invariant fuzzing, symbolic execution (Halmos), fork-state verification. Active on Immunefi and Sherlock. |
 | [**Agentis**](https://github.com/Replikanti/agentis) | `agent runtime` | Open-core platform for autonomous agents: Rust runtime, agent DSL and evolution engine, with capability-based security and cognitive budgets. |
