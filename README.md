@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Martin Holy: crypto and trading systems, AI agent harnesses" width="100%">
+<img src="assets/banner.svg" alt="Martin Holy, agent-driven debugging and market research" width="100%">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ylohnitram-1e2329?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ylohnitram)
 [![Website](https://img.shields.io/badge/Web-ylohnitram.dev-1e2329?style=flat-square&logo=googlechrome&logoColor=white)](https://ylohnitram.dev)
@@ -11,13 +11,14 @@
 
 </div>
 
-I build systems that read markets and agents that do real work: Rust research machinery for the BTC perpetual, agent-driven debugging in an isolated sandbox, and the harnesses that let LLM agents run unattended. Prague, remote, with 15+ years of deployment automation, DevOps and platform engineering underneath.
+I build agents that do real work and systems that read markets. Right now that is Boneli, agent-driven debugging in an isolated sandbox, and MIE, Rust research machinery for the BTC perpetual. Both are built through the harnesses that let LLM agents run unattended. Prague, remote, with 15+ years of deployment automation, DevOps and platform engineering underneath.
 
 ```text
+bug report → replica → reproduction → root cause → fix → pull request
 market state → regime → conditional behavior → bias → location → trigger → execution → outcome
 ```
 
-Measure first. An edge counts only if it survives replay, out-of-sample validation and an honest attempt to refute it, and "no suitable strategy" is a valid answer. Same rule for agents.
+Measure first. An edge counts only if it survives replay, out-of-sample validation and an honest attempt to refute it, and "no suitable strategy" is a valid answer. Same rule for agents. A fix counts only when its reproduction test goes from red to green in a clean sandbox.
 
 ### Currently building
 
@@ -25,6 +26,11 @@ Measure first. An edge counts only if it survives replay, out-of-sample validati
 |---|---|---|
 | [**Boneli**](https://github.com/Replikanti/boneli) | `agent debugging` | Agent-driven debugging, in Rust. Builds a replica of the application with data for every bug, reproduces the bug in it, finds the root cause with verified citations and opens the fix as a pull request. Agents run in its own sandbox runtime with no network and no secrets, and a fix passes only when the reproduction test goes from red to green in a clean environment. The runner is open source under Apache 2.0. In development. |
 | [**MIE**](https://github.com/Replikanti/mie) | `btc perps` | Market Intelligence Engine for the BTCUSDT perpetual, in Rust. Maps market state, regime and order flow, measures how the market behaves in each context, and only then discovers and validates strategies. Agents run the research loop, never the numbers. |
+
+### Other projects
+
+| Project | Area | What it is |
+|---|---|---|
 | [**Agentis**](https://github.com/Replikanti/agentis) | `agent runtime` | Open-core platform for autonomous agents: Rust runtime, agent DSL and evolution engine, with capability-based security and cognitive budgets. |
 | [**Agentis Colonies**](https://github.com/Replikanti/agentis-colonies) | `agent federations` | Ready-to-run federations under Apache 2.0: a development colony that takes issues to merged PRs, protocol monitoring, security research. |
 | [**flat-cyborg**](https://github.com/Replikanti/flat-cyborg) | `llm cli harness` | PTY harness for driving LLM CLIs (Claude Code and others) from scripts and daemons, in Rust. |
@@ -39,7 +45,7 @@ languages:  Rust, TypeScript, Python, Bash, SQL, Pine Script
 markets:    Binance USDⓈ-M futures (WebSocket, REST, public archive), TradingView
 order flow: order book, CVD, open interest, volume profile, market structure
 data:       Parquet, deterministic replay, live/replay equivalence
-security:   Foundry invariant fuzzing, Halmos symbolic execution, EVM, Solana
+sandboxing: Linux namespaces, seccomp, Landlock, cgroup v2
 agents:     harnesses and runtimes, multi-agent federations, Claude Code automation
 infra:      GCP / GKE, Docker, Terraform, GitHub Actions
 tools:      Git, Vim, Claude Code, Fedora
@@ -57,8 +63,8 @@ tools:      Git, Vim, Claude Code, Fedora
 
 ### Open to
 
-Market microstructure and quant research · trading infrastructure · Web3 / DeFi security tooling · agent harnesses, runtimes and federations · Rust · open-source developer tools
+Market microstructure and quant research · trading infrastructure · agent sandboxing and debugging tools · agent harnesses, runtimes and federations · Rust · open-source developer tools
 
 ---
 
-<div align="center"><sub>map the market · measure the edge · let the agents do the grind</sub></div>
+<div align="center"><sub>reproduce the bug · map the market · measure the edge</sub></div>
