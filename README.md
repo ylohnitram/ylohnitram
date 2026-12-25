@@ -55,6 +55,7 @@ tools:      Git, Vim, Claude Code, Fedora
 
 | Project | Period | What it was |
 |---|---|---|
+| [grand-rounds](https://github.com/Replikanti/agentis-colonies/tree/main/grand-rounds) | 08/2026 – 09/2026 | Rare disease diagnosis and drug repurposing federation for the MVA Hackathon 2026 by Sage Bionetworks. [Innovation Award](https://huggingface.co/spaces/SageBio/rare-disease-real-kid-mva-hackathon-2026/discussions/37) across both tracks |
 | [dark-factory](https://github.com/Replikanti/agentis-colonies/tree/main/dark-factory) | 07/2026 – 11/2026 | Autonomous security research federation: invariant fuzzing, symbolic execution (Halmos), fork-state verification. First Immunefi submission rated Critical, closed as a duplicate |
 | [Ralph Platform](https://github.com/Replikanti/ralph-platform) | 01/2026 – 03/2026 | Production-ready digital labor automation platform built with AI-augmented engineering patterns |
 | [FlowLint](https://flowlint.dev) | 11/2025 – 03/2026 | Open-source static analysis suite for n8n: AST-based linting engine, CLI, GitHub App, Chrome Extension |
