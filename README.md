@@ -38,7 +38,7 @@ Measure first. An edge counts only if it survives replay, out-of-sample validati
 
 **Day job:** Senior AI Software Engineer at [Avvoka](https://www.avvoka.com/), building an AI engineering factory: a GitLab-integrated multi-agent harness that writes, reviews and ships production code.
 
-**Expert work:** Software Engineering Expert at [micro1](https://www.micro1.ai/) since December 2026. micro1 picked my eval from its Eval Hackathon and offered me paid expert work. I build reinforcement learning environments that test AI models on real software engineering work in the terminal.
+**Expert work:** AI Evals Expert (coding agents) at [micro1](https://www.micro1.ai/) since December 2026. micro1 picked my eval from its Eval Hackathon and offered me paid expert work. I build reinforcement learning environments that test AI models on real software engineering work in the terminal.
 
 ### Stack
 
